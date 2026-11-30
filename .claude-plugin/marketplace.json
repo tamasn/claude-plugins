@@ -1,0 +1,27 @@
+{
+  "name": "tamasn-dev",
+  "owner": {
+    "name": "tamasn"
+  },
+  "metadata": {
+    "description": "rig and memex for Claude Code, dev channel: every change as soon as it is published"
+  },
+  "plugins": [
+    {
+      "name": "rig",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tamasn/rig.git",
+        "ref": "next"
+      }
+    },
+    {
+      "name": "memex",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tamasn/memex-plugin.git",
+        "ref": "next"
+      }
+    }
+  ]
+}
