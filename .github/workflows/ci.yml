@@ -41,4 +41,4 @@ jobs:
         if: hashFiles('.claude-plugin/marketplace.json') != ''
         run: |
           npm install -g @anthropic-ai/claude-code@2.1.316
-          claude plugin validate .
+          claude plugin validate --strict .

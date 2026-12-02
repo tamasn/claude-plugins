@@ -1,0 +1,20 @@
+{
+  "name": "tamasn",
+  "owner": {
+    "name": "tamasn"
+  },
+  "metadata": {
+    "description": "rig and memex for Claude Code, prod channel: tagged releases that have passed every release gate"
+  },
+  "plugins": [
+    {
+      "name": "rig",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/tamasn/rig.git",
+        "ref": "v0.3.1",
+        "sha": "0dc41bb4727499e49347bfeb975d7fd37844b2e7"
+      }
+    }
+  ]
+}
